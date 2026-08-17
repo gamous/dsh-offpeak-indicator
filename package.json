@@ -1,0 +1,30 @@
+{
+  "name": "dsh-offpeak-indicator",
+  "version": "0.2.0",
+  "description": "dsh (DeepSeek Harness) web client plugin: a peak/off-peak (梁文峰/梁文谷) badge plus the official-API balance pill, shown before the model-selection bar and only while the session's provider is deepseek-official. Peak rule: Beijing 09:00-12:00 / 14:00-18:00.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "license": "MIT"
+}
